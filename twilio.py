@@ -49,11 +49,11 @@ def get_incident(login_data):
 
         url = f""
         params = {
+            "query": "recordID=''",
             "deleted": 0,
             "limit": 1,
             "sort": "createdAt DESC"
         }
-
         
         session = login_data["session"]
         session.cookies.set("sstoken", login_data["token"])
